@@ -1,10 +1,9 @@
 # nestie-legal (GitHub Pages)
 
-Drop these files in the root of a public repo `nestie-legal`, then Settings > Pages > Deploy from branch `main` / root.
-URLs: https://bsakhuja.github.io/nestie-legal/privacy and /terms (GitHub Pages serves privacy.html at /privacy).
+Public pages for the Nestie app, served by GitHub Pages from `main` / root:
 
-Before publishing:
-1. (Done) Placeholders filled.
-2. (Done) Draft boxes removed.
-3. Have a lawyer review. Drafts only, not legal advice.
-4. Keep the privacy page in step with the app (new data types, SDKs, features).
+- https://bsakhuja.github.io/nestie-legal/ is the support page (App Store Support URL)
+- https://bsakhuja.github.io/nestie-legal/privacy is the Privacy Policy
+- https://bsakhuja.github.io/nestie-legal/terms is the Terms of Use
+
+GitHub Pages serves `privacy.html` at `/privacy`. Keep the privacy page in step with the app (new data types, SDKs, features) and bump its effective date when it changes. These pages are drafts, not legal advice.
